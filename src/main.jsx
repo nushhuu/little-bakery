@@ -4,7 +4,7 @@ import { ArrowDown, ArrowRight, CakeSlice, Heart, Instagram, Menu, Sparkles } fr
 import './style.css';
 
 // Replace this with your number, including country code, without +, spaces, or dashes.
-const WHATSAPP_NUMBER = '916376930419';
+const WHATSAPP_NUMBER = '919920014489';
 const whatsappLink = (message = 'Hi! I would love to order a cake.') =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 
